@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VisualElement" style="flex-grow: 1; justify-content: center; align-self: auto; align-items: center; background-color: rgb(255, 37, 37); align-content: auto;">
+        <ui:Label text="GAME OVER" name="GameOverText" style="font-size: 50px; align-self: center; align-items: center;" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\titin\\projetCours\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\scoreboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scoreboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|c:\\users\\titin\\projetcours\\assets\\scripts\\player\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\enemy\\trapmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\trapmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\colision\\bonusescollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\colision\\bonusescollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\arenamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\arenamanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\spawner\\coinspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawner\\coinspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\player\\inputmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\inputmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\colision\\scorecollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\colision\\scorecollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\colision\\colisionscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\colision\\colisionscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\coinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\coinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\spawner\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawner\\enemyspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\spawner\\trapspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawner\\trapspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\enemy\\meteormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\meteormanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|C:\\Users\\titin\\projetCours\\assets\\scripts\\enemy\\projectilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF506FEB-086E-C7A7-8828-CCDE585572C6}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\projectilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BonusesCollision.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Colision\\BonusesCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Colision\\BonusesCollision.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Colision\\BonusesCollision.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Colision\\BonusesCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T15:18:10.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ScoreCollision.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Colision\\ScoreCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Colision\\ScoreCollision.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Colision\\ScoreCollision.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Colision\\ScoreCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T15:14:55.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ColisionScript.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Colision\\ColisionScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Colision\\ColisionScript.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Colision\\ColisionScript.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Colision\\ColisionScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T15:14:52.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InputMovement.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Player\\InputMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\InputMovement.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Player\\InputMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\InputMovement.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T15:04:55.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoinSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Spawner\\CoinSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner\\CoinSpawner.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Spawner\\CoinSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner\\CoinSpawner.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:54:09.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CoinManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\CoinManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CoinManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\CoinManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CoinManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:26:12.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrapManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Enemy\\TrapManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\TrapManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Enemy\\TrapManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\TrapManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T13:10:23.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Player\\PlayerManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Player\\PlayerManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T11:23:21.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScoreBoardManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\ScoreBoardManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ScoreBoardManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\ScoreBoardManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ScoreBoardManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAACcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T11:21:59.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MeteorManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Enemy\\MeteorManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\MeteorManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Enemy\\MeteorManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\MeteorManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T11:08:41.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrapSpawner.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Spawner\\TrapSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner\\TrapSpawner.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Spawner\\TrapSpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner\\TrapSpawner.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:59:11.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EnemySpawner.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Spawner\\EnemySpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Spawner\\EnemySpawner.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Spawner\\EnemySpawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Spawner\\EnemySpawner.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:48:17.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProjectileManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Enemy\\ProjectileManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\ProjectileManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\Enemy\\ProjectileManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\ProjectileManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:38:52.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArenaManager.cs",
+              "DocumentMoniker": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\ArenaManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ArenaManager.cs",
+              "ToolTip": "C:\\Users\\titin\\projetCours\\Assets\\Scripts\\ArenaManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ArenaManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T13:46:37.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
